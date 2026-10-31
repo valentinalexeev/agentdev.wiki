@@ -1,1 +1,16 @@
-Welcome to the agentdev wiki!
+# agentdev documentation
+
+agentdev runs a team of Claude Code agents on Kubernetes. Each agent has its own forge account, picks up the
+issues assigned to it, opens pull requests and reacts to review feedback. People decide and merge; agents never do.
+
+| Page | For | Covers |
+|---|---|---|
+| [Concepts](concepts) | everyone | agents, projects, router, process pack, sandboxing, what agents may and may not do |
+| [User guide](user-guide) | people working with agents | writing issues, reviewing agent PRs, asking questions, what to expect |
+| [Install](install) | admins | local evaluation on kind, production on GCP/GKE |
+| [Administration](admin) | admins | projects, agents, credentials, concurrency, scale to zero, upgrades, removal |
+| [Troubleshooting](troubleshooting) | admins | symptoms, where to look, fixes |
+| [Decision records](adr) | maintainers | architecture decisions (ADR) |
+
+These pages live in the repository (`docs/`) so they are reviewed like code and versioned with each release.
+The GitHub wiki is a published copy (see the sync note in [Administration](admin#documentation)).
