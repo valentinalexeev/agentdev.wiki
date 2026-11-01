@@ -8,9 +8,11 @@ issues assigned to it, opens pull requests and reacts to review feedback. People
 | [Concepts](concepts) | everyone | agents, projects, router, process pack, sandboxing, what agents may and may not do |
 | [User guide](user-guide) | people working with agents | writing issues, reviewing agent PRs, asking questions, what to expect |
 | [Install](install) | admins | local evaluation on kind, production on GCP/GKE |
+| [Private deployment](private-deployment) | admins | one GKE + GitHub + Google Workspace instance from a private repo: secrets, first admin, backup, upgrade, security checklist |
 | [Administration](admin) | admins | projects, agents, credentials, concurrency, scale to zero, upgrades, removal |
 | [Troubleshooting](troubleshooting) | admins | symptoms, where to look, fixes |
 | [Writing the manuals](writing) | contributors | ASD-STE100 rules and the project word list for the manuals |
+| [Release checklist](release) | maintainers | gates and steps to cut a release (1.0.0) |
 | [Decision records](adr) | maintainers | architecture decisions (ADR) |
 
 These pages live in the repository (`docs/`) so they are reviewed like code and versioned with each release.
